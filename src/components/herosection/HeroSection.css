@@ -1,0 +1,28 @@
+.hero-section {
+  background-color: #fff7f3;
+  position: relative;
+}
+
+.text-highlight {
+  color: #000000;
+  font-weight: bold;
+}
+
+.hero-image {
+  max-height: 500px;
+}
+
+.product-card {
+  top: 20%;
+  right: 10%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.likes-box {
+  bottom: 10%;
+  left: 10%;
+  background: #fff;
+}

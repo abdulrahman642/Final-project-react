@@ -1,0 +1,94 @@
+/* إعدادات عامة */
+body {
+    margin: 0;
+    font-family: "Cairo", sans-serif;
+    background-color: #f9f9f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* رأس الصفحة */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #004466;
+    padding: 15px 40px;
+    color: white;
+}
+
+.topbar .menu-links ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.topbar .menu-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.topbar .menu-links a:hover {
+    text-decoration: underline;
+}
+
+/* القسم الرئيسي */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right, #004466, #0099cc);
+    color: white;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: white;
+    color: #004466;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hero button:hover {
+    background: #f1f1f1;
+}
+
+/* أقسام المعلومات */
+.info-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.services-list {
+    list-style: square;
+    padding: 0;
+}
+
+/* التواصل */
+#contact-form {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contact-form input, 
+#contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* الفوتر */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #004466;
+    color: white;
+}
